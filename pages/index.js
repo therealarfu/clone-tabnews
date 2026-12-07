@@ -1,5 +1,5 @@
 function Home() {
-    return <h1>Oi amor esse é meu primeiro site no curso, te amo muito gatinha linda, se tu gostou manda um like</h1>
+  return <h1>oi meu nome é arthur</h1>
 }
 
 export default Home;
